@@ -1,0 +1,70 @@
+{
+  "vit": {
+    "label": "ViT-B/16",
+    "backbone": "vit_b16",
+    "srcc": 0.04408231099995902,
+    "plcc": 0.08782201260328293,
+    "mse": 1.224881649017334,
+    "srcc_attr_avg": 0.2533687893472801,
+    "attr_srcc": {
+      "color_harmony": 0.43574971210281227,
+      "vivid_color": 0.6495751227274895,
+      "good_lighting": 0.36567097798114395,
+      "motion_blur": 0.059119159670306544,
+      "shallow_depth_of_field": 0.26919988773232206,
+      "rule_of_thirds": 0.09829385693556414,
+      "balancing_element": 0.13505768347295516,
+      "repetition": 0.04934328758197345,
+      "symmetry": 0.03494701402976709,
+      "interesting_content": 0.36519037946255145,
+      "object_emphasis": 0.32490960112319556
+    },
+    "fusion_weights": {
+      "color_harmony": 0.07675661891698837,
+      "vivid_color": 0.1262141466140747,
+      "good_lighting": 0.12251375615596771,
+      "motion_blur": 0.10718511790037155,
+      "shallow_depth_of_field": 0.07741343975067139,
+      "rule_of_thirds": 0.08157086372375488,
+      "balancing_element": 0.07958989590406418,
+      "repetition": 0.09172728657722473,
+      "symmetry": 0.07743913680315018,
+      "interesting_content": 0.08306563645601273,
+      "object_emphasis": 0.07652410119771957
+    }
+  },
+  "r50": {
+    "label": "ResNet-50",
+    "backbone": "resnet50",
+    "srcc": 0.04169929094049579,
+    "plcc": 0.042171552777290344,
+    "mse": 1.2479006052017212,
+    "srcc_attr_avg": 0.02865783532652894,
+    "attr_srcc": {
+      "color_harmony": 0.24878665752651605,
+      "vivid_color": 0.0047626680868053635,
+      "good_lighting": -0.01607908478136911,
+      "motion_blur": 0.0193800809218933,
+      "shallow_depth_of_field": -0.026194232589287023,
+      "rule_of_thirds": 0.010423603771663018,
+      "balancing_element": 0.027319308709926892,
+      "repetition": -0.034660179254702744,
+      "symmetry": -0.02641784695782393,
+      "interesting_content": 0.029979830935207848,
+      "object_emphasis": 0.07793538222298871
+    },
+    "fusion_weights": {
+      "color_harmony": 0.055057890713214874,
+      "vivid_color": 0.10697007179260254,
+      "good_lighting": 0.07136183232069016,
+      "motion_blur": 0.09601663053035736,
+      "shallow_depth_of_field": 0.13263435661792755,
+      "rule_of_thirds": 0.10119807720184326,
+      "balancing_element": 0.09587271511554718,
+      "repetition": 0.0346970297396183,
+      "symmetry": 0.06977082043886185,
+      "interesting_content": 0.19280673563480377,
+      "object_emphasis": 0.04361388459801674
+    }
+  }
+}

@@ -1,0 +1,140 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU
+AADB: train=8458, val=500, test=1000
+Model: ResNet-50 | Params: 30.2M | Fusion: direct weighted sum (P0)
+Starting: ResNet-50 + P0 fix (direct weighted sum, 80 epochs)...
+------------------------------------------------------------
+Visualizer created: saving plots to training_plots_p0_fix
+训练配置:
+  设备: cuda
+  Batch size: 64 x 1 累积 = 等效 64
+  AMP: 启用
+  ortho_weight: 0.05
+  lr: 0.0001, warmup: 10 epochs
+  patience: 60, epochs: 80
+  模型保存路径: best_model_p0_fix.pth
+
+Epoch   1/80 | lr=1.00e-05 | train_loss=389.0182 | val_loss=14.2628 | val_SRCC_final=0.2388 | val_LCC_final=0.2305 | val_SRCC_attr_avg=0.0934
+         branch_cos_sim=0.2711 (target <0.10 for decoupled)
+         ortho=0.0394 | Harmony:38.002 | V.Color:32.506 | Light:39.264 | M.Blur:23.850 | DoF:35.233 | Thirds:39.478 | Balance:29.093 | Repeat:33.553 | Symm:26.004 | Content:54.164 | Emphasis:31.842
+Epoch   2/80 | lr=2.00e-05 | train_loss=99.9640 | val_loss=12.5888 | val_SRCC_final=0.2791 | val_LCC_final=0.2781 | val_SRCC_attr_avg=0.1140
+         branch_cos_sim=0.2653 (target <0.10 for decoupled)
+         ortho=0.0350 | Harmony:10.271 | V.Color:9.165 | Light:13.170 | M.Blur:8.676 | DoF:11.948 | Thirds:7.975 | Balance:5.891 | Repeat:7.875 | Symm:7.139 | Content:6.753 | Emphasis:9.071
+Epoch   3/80 | lr=3.00e-05 | train_loss=83.7776 | val_loss=10.9835 | val_SRCC_final=0.3347 | val_LCC_final=0.3397 | val_SRCC_attr_avg=0.1504
+         branch_cos_sim=0.2548 (target <0.10 for decoupled)
+         ortho=0.0339 | Harmony:8.616 | V.Color:7.861 | Light:11.074 | M.Blur:7.820 | DoF:10.310 | Thirds:6.412 | Balance:4.803 | Repeat:6.629 | Symm:5.603 | Content:5.724 | Emphasis:7.160
+Epoch   4/80 | lr=4.00e-05 | train_loss=66.7715 | val_loss=8.4887 | val_SRCC_final=0.3088 | val_LCC_final=0.3077 | val_SRCC_attr_avg=0.1912
+         branch_cos_sim=0.2438 (target <0.10 for decoupled)
+         ortho=0.0322 | Harmony:6.821 | V.Color:6.588 | Light:8.910 | M.Blur:6.218 | DoF:8.510 | Thirds:5.005 | Balance:3.647 | Repeat:4.997 | Symm:4.464 | Content:4.433 | Emphasis:5.687
+Epoch   5/80 | lr=5.00e-05 | train_loss=49.0975 | val_loss=7.2802 | val_SRCC_final=0.3483 | val_LCC_final=0.3405 | val_SRCC_attr_avg=0.2249
+         branch_cos_sim=0.2307 (target <0.10 for decoupled)
+         ortho=0.0301 | Harmony:4.743 | V.Color:4.924 | Light:6.295 | M.Blur:4.716 | DoF:6.331 | Thirds:3.816 | Balance:2.689 | Repeat:3.839 | Symm:3.469 | Content:3.256 | Emphasis:3.798
+Epoch   6/80 | lr=6.00e-05 | train_loss=36.1887 | val_loss=6.6056 | val_SRCC_final=0.3794 | val_LCC_final=0.3910 | val_SRCC_attr_avg=0.2654
+         branch_cos_sim=0.2172 (target <0.10 for decoupled)
+         ortho=0.0274 | Harmony:3.423 | V.Color:3.689 | Light:4.441 | M.Blur:3.551 | DoF:4.648 | Thirds:2.859 | Balance:2.095 | Repeat:2.878 | Symm:2.539 | Content:2.409 | Emphasis:2.683
+Epoch   7/80 | lr=7.00e-05 | train_loss=26.0998 | val_loss=6.4756 | val_SRCC_final=0.4613 | val_LCC_final=0.4656 | val_SRCC_attr_avg=0.2994
+         branch_cos_sim=0.2040 (target <0.10 for decoupled)
+         ortho=0.0252 | Harmony:2.198 | V.Color:2.638 | Light:3.155 | M.Blur:2.621 | DoF:3.263 | Thirds:2.175 | Balance:1.511 | Repeat:2.259 | Symm:1.857 | Content:1.816 | Emphasis:1.788
+Epoch   8/80 | lr=8.00e-05 | train_loss=19.1749 | val_loss=6.1823 | val_SRCC_final=0.5236 | val_LCC_final=0.5141 | val_SRCC_attr_avg=0.3233
+         branch_cos_sim=0.1890 (target <0.10 for decoupled)
+         ortho=0.0227 | Harmony:1.598 | V.Color:1.852 | Light:2.178 | M.Blur:1.927 | DoF:2.437 | Thirds:1.579 | Balance:1.229 | Repeat:1.648 | Symm:1.412 | Content:1.355 | Emphasis:1.252
+Epoch   9/80 | lr=9.00e-05 | train_loss=14.5002 | val_loss=6.1322 | val_SRCC_final=0.5427 | val_LCC_final=0.5381 | val_SRCC_attr_avg=0.3235
+         branch_cos_sim=0.1764 (target <0.10 for decoupled)
+         ortho=0.0205 | Harmony:1.106 | V.Color:1.431 | Light:1.593 | M.Blur:1.419 | DoF:1.846 | Thirds:1.222 | Balance:0.979 | Repeat:1.273 | Symm:1.078 | Content:1.003 | Emphasis:0.924
+Epoch  10/80 | lr=1.00e-04 | train_loss=11.4286 | val_loss=6.0466 | val_SRCC_final=0.5527 | val_LCC_final=0.5497 | val_SRCC_attr_avg=0.3262
+         branch_cos_sim=0.1647 (target <0.10 for decoupled)
+         ortho=0.0188 | Harmony:0.854 | V.Color:1.085 | Light:1.230 | M.Blur:1.129 | DoF:1.461 | Thirds:0.978 | Balance:0.796 | Repeat:0.953 | Symm:0.871 | Content:0.802 | Emphasis:0.694
+Epoch  11/80 | lr=1.00e-04 | train_loss=9.2403 | val_loss=5.9364 | val_SRCC_final=0.5640 | val_LCC_final=0.5653 | val_SRCC_attr_avg=0.3279
+         branch_cos_sim=0.1519 (target <0.10 for decoupled)
+         ortho=0.0172 | Harmony:0.717 | V.Color:0.845 | Light:0.962 | M.Blur:0.880 | DoF:1.156 | Thirds:0.806 | Balance:0.662 | Repeat:0.768 | Symm:0.693 | Content:0.640 | Emphasis:0.573
+Epoch  12/80 | lr=9.96e-05 | train_loss=7.8169 | val_loss=5.8867 | val_SRCC_final=0.5493 | val_LCC_final=0.5511 | val_SRCC_attr_avg=0.3403
+         branch_cos_sim=0.1438 (target <0.10 for decoupled)
+         ortho=0.0159 | Harmony:0.617 | V.Color:0.687 | Light:0.834 | M.Blur:0.752 | DoF:0.931 | Thirds:0.680 | Balance:0.586 | Repeat:0.640 | Symm:0.581 | Content:0.538 | Emphasis:0.467
+Epoch  13/80 | lr=9.84e-05 | train_loss=6.8041 | val_loss=5.7589 | val_SRCC_final=0.5881 | val_LCC_final=0.5897 | val_SRCC_attr_avg=0.3507
+         branch_cos_sim=0.1378 (target <0.10 for decoupled)
+         ortho=0.0152 | Harmony:0.550 | V.Color:0.594 | Light:0.721 | M.Blur:0.658 | DoF:0.805 | Thirds:0.598 | Balance:0.525 | Repeat:0.538 | Symm:0.467 | Content:0.457 | Emphasis:0.411
+Epoch  14/80 | lr=9.65e-05 | train_loss=6.1003 | val_loss=5.8762 | val_SRCC_final=0.5676 | val_LCC_final=0.5690 | val_SRCC_attr_avg=0.3413
+         branch_cos_sim=0.1318 (target <0.10 for decoupled)
+         ortho=0.0145 | Harmony:0.512 | V.Color:0.522 | Light:0.637 | M.Blur:0.598 | DoF:0.711 | Thirds:0.535 | Balance:0.482 | Repeat:0.456 | Symm:0.438 | Content:0.403 | Emphasis:0.354
+Epoch  15/80 | lr=9.39e-05 | train_loss=5.6097 | val_loss=5.7824 | val_SRCC_final=0.5909 | val_LCC_final=0.5877 | val_SRCC_attr_avg=0.3494
+         branch_cos_sim=0.1284 (target <0.10 for decoupled)
+         ortho=0.0140 | Harmony:0.490 | V.Color:0.479 | Light:0.601 | M.Blur:0.571 | DoF:0.632 | Thirds:0.494 | Balance:0.453 | Repeat:0.397 | Symm:0.374 | Content:0.357 | Emphasis:0.321
+Epoch  16/80 | lr=9.05e-05 | train_loss=5.2367 | val_loss=5.7069 | val_SRCC_final=0.5794 | val_LCC_final=0.5893 | val_SRCC_attr_avg=0.3617
+         branch_cos_sim=0.1250 (target <0.10 for decoupled)
+         ortho=0.0136 | Harmony:0.466 | V.Color:0.445 | Light:0.563 | M.Blur:0.549 | DoF:0.601 | Thirds:0.463 | Balance:0.425 | Repeat:0.356 | Symm:0.331 | Content:0.317 | Emphasis:0.292
+Epoch  17/80 | lr=8.66e-05 | train_loss=4.8742 | val_loss=5.6938 | val_SRCC_final=0.5878 | val_LCC_final=0.5926 | val_SRCC_attr_avg=0.3609
+         branch_cos_sim=0.1226 (target <0.10 for decoupled)
+         ortho=0.0133 | Harmony:0.447 | V.Color:0.419 | Light:0.530 | M.Blur:0.514 | DoF:0.551 | Thirds:0.423 | Balance:0.400 | Repeat:0.330 | Symm:0.304 | Content:0.290 | Emphasis:0.256
+Epoch  18/80 | lr=8.21e-05 | train_loss=4.6304 | val_loss=5.6717 | val_SRCC_final=0.5664 | val_LCC_final=0.5670 | val_SRCC_attr_avg=0.3575
+         branch_cos_sim=0.1207 (target <0.10 for decoupled)
+         ortho=0.0132 | Harmony:0.446 | V.Color:0.402 | Light:0.522 | M.Blur:0.515 | DoF:0.531 | Thirds:0.395 | Balance:0.365 | Repeat:0.279 | Symm:0.282 | Content:0.263 | Emphasis:0.228
+Epoch  19/80 | lr=7.70e-05 | train_loss=4.3058 | val_loss=5.6365 | val_SRCC_final=0.5945 | val_LCC_final=0.5906 | val_SRCC_attr_avg=0.3633
+         branch_cos_sim=0.1187 (target <0.10 for decoupled)
+         ortho=0.0130 | Harmony:0.434 | V.Color:0.371 | Light:0.497 | M.Blur:0.510 | DoF:0.488 | Thirds:0.345 | Balance:0.335 | Repeat:0.246 | Symm:0.244 | Content:0.241 | Emphasis:0.203
+Epoch  20/80 | lr=7.16e-05 | train_loss=4.0655 | val_loss=5.6599 | val_SRCC_final=0.5919 | val_LCC_final=0.5913 | val_SRCC_attr_avg=0.3503
+         branch_cos_sim=0.1172 (target <0.10 for decoupled)
+         ortho=0.0127 | Harmony:0.422 | V.Color:0.369 | Light:0.488 | M.Blur:0.502 | DoF:0.478 | Thirds:0.302 | Balance:0.308 | Repeat:0.217 | Symm:0.214 | Content:0.214 | Emphasis:0.174
+Epoch  21/80 | lr=6.58e-05 | train_loss=3.8422 | val_loss=5.5916 | val_SRCC_final=0.5985 | val_LCC_final=0.6000 | val_SRCC_attr_avg=0.3562
+         branch_cos_sim=0.1161 (target <0.10 for decoupled)
+         ortho=0.0127 | Harmony:0.421 | V.Color:0.361 | Light:0.470 | M.Blur:0.495 | DoF:0.456 | Thirds:0.266 | Balance:0.270 | Repeat:0.197 | Symm:0.185 | Content:0.193 | Emphasis:0.160
+Epoch  22/80 | lr=5.98e-05 | train_loss=3.6247 | val_loss=5.5495 | val_SRCC_final=0.6004 | val_LCC_final=0.6020 | val_SRCC_attr_avg=0.3589
+         branch_cos_sim=0.1153 (target <0.10 for decoupled)
+         ortho=0.0125 | Harmony:0.411 | V.Color:0.348 | Light:0.463 | M.Blur:0.487 | DoF:0.439 | Thirds:0.236 | Balance:0.241 | Repeat:0.171 | Symm:0.169 | Content:0.167 | Emphasis:0.135
+Epoch  23/80 | lr=5.36e-05 | train_loss=3.4814 | val_loss=5.5555 | val_SRCC_final=0.6103 | val_LCC_final=0.6041 | val_SRCC_attr_avg=0.3642
+         branch_cos_sim=0.1149 (target <0.10 for decoupled)
+         ortho=0.0125 | Harmony:0.410 | V.Color:0.346 | Light:0.459 | M.Blur:0.501 | DoF:0.433 | Thirds:0.205 | Balance:0.203 | Repeat:0.148 | Symm:0.149 | Content:0.147 | Emphasis:0.123
+Epoch  24/80 | lr=4.74e-05 | train_loss=3.2452 | val_loss=5.6186 | val_SRCC_final=0.6082 | val_LCC_final=0.6071 | val_SRCC_attr_avg=0.3628
+         branch_cos_sim=0.1140 (target <0.10 for decoupled)
+         ortho=0.0125 | Harmony:0.398 | V.Color:0.327 | Light:0.440 | M.Blur:0.468 | DoF:0.413 | Thirds:0.184 | Balance:0.167 | Repeat:0.128 | Symm:0.128 | Content:0.135 | Emphasis:0.114
+Epoch  25/80 | lr=4.12e-05 | train_loss=3.1615 | val_loss=5.5680 | val_SRCC_final=0.5984 | val_LCC_final=0.6026 | val_SRCC_attr_avg=0.3546
+         branch_cos_sim=0.1137 (target <0.10 for decoupled)
+         ortho=0.0124 | Harmony:0.397 | V.Color:0.322 | Light:0.443 | M.Blur:0.482 | DoF:0.414 | Thirds:0.171 | Balance:0.144 | Repeat:0.123 | Symm:0.117 | Content:0.115 | Emphasis:0.095
+Epoch  26/80 | lr=3.52e-05 | train_loss=3.0323 | val_loss=5.5447 | val_SRCC_final=0.6084 | val_LCC_final=0.6129 | val_SRCC_attr_avg=0.3557
+         branch_cos_sim=0.1135 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.389 | V.Color:0.317 | Light:0.429 | M.Blur:0.476 | DoF:0.403 | Thirds:0.155 | Balance:0.130 | Repeat:0.114 | Symm:0.103 | Content:0.102 | Emphasis:0.087
+Epoch  27/80 | lr=2.94e-05 | train_loss=2.9426 | val_loss=5.5314 | val_SRCC_final=0.6172 | val_LCC_final=0.6165 | val_SRCC_attr_avg=0.3609
+         branch_cos_sim=0.1127 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.397 | V.Color:0.322 | Light:0.433 | M.Blur:0.481 | DoF:0.396 | Thirds:0.134 | Balance:0.105 | Repeat:0.097 | Symm:0.088 | Content:0.086 | Emphasis:0.074
+Epoch  28/80 | lr=2.40e-05 | train_loss=2.8673 | val_loss=5.4903 | val_SRCC_final=0.6168 | val_LCC_final=0.6132 | val_SRCC_attr_avg=0.3619
+         branch_cos_sim=0.1126 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.398 | V.Color:0.320 | Light:0.432 | M.Blur:0.476 | DoF:0.393 | Thirds:0.124 | Balance:0.100 | Repeat:0.087 | Symm:0.073 | Content:0.076 | Emphasis:0.062
+Epoch  29/80 | lr=1.89e-05 | train_loss=2.7792 | val_loss=5.5202 | val_SRCC_final=0.6183 | val_LCC_final=0.6144 | val_SRCC_attr_avg=0.3587
+         branch_cos_sim=0.1122 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.396 | V.Color:0.310 | Light:0.423 | M.Blur:0.469 | DoF:0.394 | Thirds:0.114 | Balance:0.085 | Repeat:0.080 | Symm:0.062 | Content:0.068 | Emphasis:0.057
+Epoch  30/80 | lr=1.44e-05 | train_loss=2.7271 | val_loss=5.4934 | val_SRCC_final=0.6139 | val_LCC_final=0.6166 | val_SRCC_attr_avg=0.3556
+         branch_cos_sim=0.1122 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.388 | V.Color:0.311 | Light:0.416 | M.Blur:0.475 | DoF:0.382 | Thirds:0.106 | Balance:0.081 | Repeat:0.072 | Symm:0.061 | Content:0.061 | Emphasis:0.054
+Epoch  31/80 | lr=1.05e-05 | train_loss=2.6976 | val_loss=5.4698 | val_SRCC_final=0.6169 | val_LCC_final=0.6155 | val_SRCC_attr_avg=0.3594
+         branch_cos_sim=0.1121 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.384 | V.Color:0.309 | Light:0.418 | M.Blur:0.471 | DoF:0.380 | Thirds:0.105 | Balance:0.078 | Repeat:0.072 | Symm:0.055 | Content:0.060 | Emphasis:0.051
+Epoch  32/80 | lr=7.12e-06 | train_loss=2.6628 | val_loss=5.4720 | val_SRCC_final=0.6162 | val_LCC_final=0.6166 | val_SRCC_attr_avg=0.3585
+         branch_cos_sim=0.1119 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.382 | V.Color:0.304 | Light:0.424 | M.Blur:0.477 | DoF:0.371 | Thirds:0.094 | Balance:0.072 | Repeat:0.066 | Symm:0.056 | Content:0.056 | Emphasis:0.045
+Epoch  33/80 | lr=4.48e-06 | train_loss=2.6557 | val_loss=5.4695 | val_SRCC_final=0.6183 | val_LCC_final=0.6198 | val_SRCC_attr_avg=0.3612
+         branch_cos_sim=0.1118 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.394 | V.Color:0.316 | Light:0.417 | M.Blur:0.477 | DoF:0.382 | Thirds:0.093 | Balance:0.064 | Repeat:0.064 | Symm:0.045 | Content:0.048 | Emphasis:0.039
+Epoch  34/80 | lr=2.56e-06 | train_loss=2.6336 | val_loss=5.4446 | val_SRCC_final=0.6204 | val_LCC_final=0.6217 | val_SRCC_attr_avg=0.3636
+         branch_cos_sim=0.1118 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.387 | V.Color:0.300 | Light:0.422 | M.Blur:0.481 | DoF:0.378 | Thirds:0.092 | Balance:0.064 | Repeat:0.061 | Symm:0.047 | Content:0.049 | Emphasis:0.038
+Epoch  35/80 | lr=1.39e-06 | train_loss=2.6398 | val_loss=5.4458 | val_SRCC_final=0.6193 | val_LCC_final=0.6210 | val_SRCC_attr_avg=0.3626
+         branch_cos_sim=0.1118 (target <0.10 for decoupled)
+         ortho=0.0123 | Harmony:0.388 | V.Color:0.308 | Light:0.423 | M.Blur:0.476 | DoF:0.375 | Thirds:0.091 | Balance:0.060 | Repeat:0.062 | Symm:0.049 | Content:0.051 | Emphasis:0.043
+Epoch  36/80 | lr=6.00e-05 | train_loss=2.6119 | val_loss=5.4447 | val_SRCC_final=0.6181 | val_LCC_final=0.6201 | val_SRCC_attr_avg=0.3623
+         branch_cos_sim=0.1117 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.388 | V.Color:0.310 | Light:0.422 | M.Blur:0.479 | DoF:0.374 | Thirds:0.083 | Balance:0.056 | Repeat:0.059 | Symm:0.044 | Content:0.045 | Emphasis:0.039
+Epoch  37/80 | lr=5.98e-05 | train_loss=2.6902 | val_loss=5.5704 | val_SRCC_final=0.6044 | val_LCC_final=0.6105 | val_SRCC_attr_avg=0.3557
+         branch_cos_sim=0.1112 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.393 | V.Color:0.307 | Light:0.421 | M.Blur:0.476 | DoF:0.377 | Thirds:0.101 | Balance:0.073 | Repeat:0.068 | Symm:0.053 | Content:0.056 | Emphasis:0.046
+Epoch  38/80 | lr=5.91e-05 | train_loss=2.7224 | val_loss=5.5020 | val_SRCC_final=0.5935 | val_LCC_final=0.5986 | val_SRCC_attr_avg=0.3516
+         branch_cos_sim=0.1110 (target <0.10 for decoupled)
+         ortho=0.0122 | Harmony:0.388 | V.Color:0.303 | Light:0.413 | M.Blur:0.481 | DoF:0.365 | Thirds:0.115 | Balance:0.089 | Repeat:0.075 | Symm:0.059 | Content:0.067 | Emphasis:0.052
+Epoch  39/80 | lr=5.79e-05 | train_loss=2.6069 | val_loss=5.5110 | val_SRCC_final=0.6099 | val_LCC_final=0.6097 | val_SRCC_attr_avg=0.3625
+         branch_cos_sim=0.1109 (target <0.10 for decoupled)
+         ortho=0.0121 | Harmony:0.369 | V.Color:0.287 | Light:0.395 | M.Blur:0.455 | DoF:0.354 | Thirds:0.106 | Balance:0.091 | Repeat:0.068 | Symm:0.063 | Content:0.065 | Emphasis:0.049
+Epoch  40/80 | lr=5.64e-05 | train_loss=2.5689 | val_loss=5.4120 | val_SRCC_final=0.6096 | val_LCC_final=0.6096 | val_SRCC_attr_avg=0.3607
+         branch_cos_sim=0.1102 (target <0.10 for decoupled)
+         ortho=0.0120 | Harmony:0.376 | V.Color:0.289 | Light:0.398 | M.Blur:0.465 | DoF:0.356 | Thirds:0.096 | Balance:0.074 | Repeat:0.064 | Symm:0.055 | Content:0.056 | Emphasis:0.041
+Epoch  41/80 | lr=5.44e-05 | train_loss=2.4890 | val_loss=5.4551 | val_SRCC_final=0.6048 | val_LCC_final=0.6016 | val_SRCC_attr_avg=0.3587
+         branch_cos_sim=0.1100 (target <0.10 for decoupled)
+         ortho=0.0121 | Harmony:0.369 | V.Color:0.289 | Light:0.400 | M.Blur:0.463 | DoF:0.347 | Thirds:0.086 | Balance:0.066 | Repeat:0.054 | Symm:0.034 | Content:0.044 | Emphasis:0.035
+Epoch  42/80 | lr=5.20e-05 | train_loss=2.4408 | val_loss=5.4250 | val_SRCC_final=0.6197 | val_LCC_final=0.6132 | val_SRCC_attr_avg=0.3710

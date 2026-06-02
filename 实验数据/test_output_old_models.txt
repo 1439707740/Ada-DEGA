@@ -1,0 +1,82 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU
+
+============================================================
+  Testing: ViT-B/16 | vit_b16
+============================================================
+  Checkpoint epoch: 22, best SRCC: 0.3909
+  Params: 88.3M
+  Test images: 1000
+
+  TEST SET RESULTS: ViT-B/16
+  SRCC=0.0441  PLCC=0.0878  MSE=1.2249
+    color_harmony                SRCC=+0.4357  w=0.0768 [L]
+    vivid_color                  SRCC=+0.6496  w=0.1262 [L]
+    good_lighting                SRCC=+0.3657  w=0.1225 [L]
+    motion_blur                  SRCC=+0.0591  w=0.1072 [L]
+    shallow_depth_of_field       SRCC=+0.2692  w=0.0774 [L]
+    rule_of_thirds               SRCC=+0.0983  w=0.0816 [H]
+    balancing_element            SRCC=+0.1351  w=0.0796 [H]
+    repetition                   SRCC=+0.0493  w=0.0917 [H]
+    symmetry                     SRCC=+0.0349  w=0.0774 [H]
+    interesting_content          SRCC=+0.3652  w=0.0831 [H]
+    object_emphasis              SRCC=+0.3249  w=0.0765 [H]
+  Avg Attr SRCC: 0.2534
+
+  Learned Fusion Weights (sorted):
+    vivid_color                  0.1262 (SRCC=+0.6496) [L]
+    good_lighting                0.1225 (SRCC=+0.3657) [L]
+    motion_blur                  0.1072 (SRCC=+0.0591) [L]
+    repetition                   0.0917 (SRCC=+0.0493) [H]
+    interesting_content          0.0831 (SRCC=+0.3652) [H]
+    rule_of_thirds               0.0816 (SRCC=+0.0983) [H]
+    balancing_element            0.0796 (SRCC=+0.1351) [H]
+    symmetry                     0.0774 (SRCC=+0.0349) [H]
+    shallow_depth_of_field       0.0774 (SRCC=+0.2692) [L]
+    color_harmony                0.0768 (SRCC=+0.4357) [L]
+    object_emphasis              0.0765 (SRCC=+0.3249) [H]
+    Low=0.5101  High=0.4899
+
+============================================================
+  Testing: ResNet-50 | resnet50
+============================================================
+  Checkpoint epoch: 2, best SRCC: 0.1305
+  Params: 30.2M
+  Test images: 1000
+
+  TEST SET RESULTS: ResNet-50
+  SRCC=0.0417  PLCC=0.0422  MSE=1.2479
+    color_harmony                SRCC=+0.2488  w=0.0551 [L]
+    vivid_color                  SRCC=+0.0048  w=0.1070 [L]
+    good_lighting                SRCC=-0.0161  w=0.0714 [L]
+    motion_blur                  SRCC=+0.0194  w=0.0960 [L]
+    shallow_depth_of_field       SRCC=-0.0262  w=0.1326 [L]
+    rule_of_thirds               SRCC=+0.0104  w=0.1012 [H]
+    balancing_element            SRCC=+0.0273  w=0.0959 [H]
+    repetition                   SRCC=-0.0347  w=0.0347 [H]
+    symmetry                     SRCC=-0.0264  w=0.0698 [H]
+    interesting_content          SRCC=+0.0300  w=0.1928 [H]
+    object_emphasis              SRCC=+0.0779  w=0.0436 [H]
+  Avg Attr SRCC: 0.0287
+
+  Learned Fusion Weights (sorted):
+    interesting_content          0.1928 (SRCC=+0.0300) [H]
+    shallow_depth_of_field       0.1326 (SRCC=-0.0262) [L]
+    vivid_color                  0.1070 (SRCC=+0.0048) [L]
+    rule_of_thirds               0.1012 (SRCC=+0.0104) [H]
+    motion_blur                  0.0960 (SRCC=+0.0194) [L]
+    balancing_element            0.0959 (SRCC=+0.0273) [H]
+    good_lighting                0.0714 (SRCC=-0.0161) [L]
+    symmetry                     0.0698 (SRCC=-0.0264) [H]
+    color_harmony                0.0551 (SRCC=+0.2488) [L]
+    object_emphasis              0.0436 (SRCC=+0.0779) [H]
+    repetition                   0.0347 (SRCC=-0.0347) [H]
+    Low=0.4620  High=0.5380
+
+============================================================
+  SUMMARY
+  Model                    SRCC     PLCC  Attr SRCC
+  ViT-B/16               0.0441   0.0878     0.2534
+  ResNet-50              0.0417   0.0422     0.0287
+
+Saved: C:\Users\14397\Desktop\模型包 - 副本\test_results.json
